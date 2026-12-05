@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trellis Strip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div><p class="eyebrow">Signal bench</p><h1>Trellis Strip</h1></div>
+      <div class="file-tools"><button id="save" type="button">Save run</button><label class="button" for="open">Open run</label><input id="open" class="file-input" type="file" accept="application/json,.json" aria-label="Open saved run"></div>
+    </div>
+  </header>
+  <main>
+    <form id="setup" class="panel setup">
+      <div class="section-head"><h2>Transmitter</h2><output id="loaded"></output></div>
+      <div class="controls">
+        <label>Signal strip<select id="strip" name="strip"></select></label>
+        <label>Physical wiring<select id="wire" name="wire"></select></label>
+        <label>Loss starts at tick<input id="loss-start" type="number" min="0" max="15" step="1" value="0" required></label>
+        <label>Lost ticks<input id="loss-length" type="number" min="0" max="16" step="1" value="0" required></label>
+        <button class="accent" type="submit">Load strip</button>
+      </div>
+      <div class="drive"><button id="step" type="button">Send next tick <span aria-hidden="true">→</span></button><output id="ticker" aria-live="polite"></output><div class="progress" id="progress" aria-hidden="true"></div></div>
+      <p id="message" class="message" role="status" hidden></p>
+    </form>
+    <div class="workbench">
+      <section class="panel monitor" aria-labelledby="trace-title">
+        <div class="section-head"><h2 id="trace-title">Legacy hard image</h2><button id="download-png">PNG ↓</button></div>
+        <canvas id="hard" width="640" height="240" role="img" aria-label="Legacy hard image for the two generators, by source position"></canvas>
+        <div class="legend" aria-label="Hard image legend"><span><i class="one"></i>1</span><span><i class="zero"></i>0</span><span><i class="future"></i>Pending</span><span><i class="erased"></i>Erased</span><span><i class="neutral"></i>0 V</span></div>
+      </section>
+      <section class="panel decoder" aria-labelledby="decoder-title">
+        <div class="section-head"><h2 id="decoder-title">Closed-path reader</h2><span id="frame-state" class="tag"></span></div>
+        <output id="words" class="word" aria-live="polite"></output>
+        <div class="readings"><div><span>Cost</span><output id="cost"></output></div><div><span>Next cost</span><output id="next-cost"></output></div><div><span>Memory</span><output id="memory"></output></div></div>
+        <form id="verify" class="verify"><label for="word">Check source word</label><div><input id="word" type="text" autocomplete="off" inputmode="numeric" pattern="[01]{8}" maxlength="8" placeholder="8 bits" required><button id="check" type="submit" disabled>Check frame</button></div></form>
+        <p id="verdict" class="message" role="status" hidden></p>
+      </section>
+    </div>
+    <div class="results">
+      <section class="panel spool" aria-labelledby="spool-title">
+        <div class="section-head"><h2 id="spool-title">Reorder buffer</h2></div>
+        <div class="readings"><div><span>Released</span><output id="released"></output></div><div><span>Waiting</span><output id="waiting"></output></div><div><span>Peak</span><output id="peak"></output></div></div>
+        <ol id="waiting-list" class="slot-list" aria-label="Logical slots currently waiting"></ol>
+      </section>
+      <section class="panel instrument" aria-labelledby="raw-title">
+        <div class="section-head"><h2 id="raw-title">Voltage log</h2><button id="download-csv">CSV ↓</button></div>
+        <div class="table-wrap" tabindex="0" aria-label="Physical reception log"><table><thead><tr><th scope="col">Tick</th><th scope="col">Slot</th><th scope="col">Reading</th><th scope="col">Released</th><th scope="col">Waiting</th></tr></thead><tbody id="voltages"></tbody></table></div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="src/app.mjs"></script>
+</body>
+</html>

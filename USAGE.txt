@@ -1,0 +1,10 @@
+Trellis Strip
+=============
+Start python3 -m http.server 8000 in this directory and open http://localhost:8000.
+Run npm test for the bench checks. No dependency install is required.
+
+Choose a signal strip and a physical wiring route. A loss window occupies consecutive physical ticks, starting at zero. Load the strip to apply those settings. Each Send next tick click consumes one physical tick. The reorder buffer releases known positions and recorded erasures in logical order. It shows its current and peak number of waiting slots. A pending logical position stops the release frontier.
+
+The legacy PNG uses a fixed hard-bit palette and logical orientation. The voltage CSV lists every physical event in arrival order. An erased voltage has empty value cells, and an arrival at zero volts is still a physical event. The closed-path reader scores the released slots. Use Check frame after all sixteen physical ticks to compare a source word to a unique minimum.
+
+Save run records the strip, wiring, loss window and number of actual ticks. Open run rebuilds the same state from these fields. Send next tick continues from that position.
