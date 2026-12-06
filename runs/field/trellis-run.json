@@ -1,0 +1,10 @@
+{
+  "schema": "trellis-strip/1",
+  "config": {
+    "strip": "scout",
+    "wire": "direct",
+    "start": 6,
+    "length": 6
+  },
+  "ticks": 16
+}

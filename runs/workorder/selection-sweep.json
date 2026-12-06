@@ -1,0 +1,178 @@
+[
+  {
+    "plan": [
+      7
+    ],
+    "sends": 1,
+    "ports": "P",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 5
+    },
+    "outageMarginP": 0,
+    "outageMarginQ": 5,
+    "worstOutage": 0,
+    "qualified": false
+  },
+  {
+    "plan": [
+      7,
+      8
+    ],
+    "sends": 2,
+    "ports": "PP",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 10
+    },
+    "outageMarginP": 0,
+    "outageMarginQ": 10,
+    "worstOutage": 0,
+    "qualified": false
+  },
+  {
+    "plan": [
+      7,
+      10
+    ],
+    "sends": 2,
+    "ports": "PQ",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 10
+    },
+    "outageMarginP": 5,
+    "outageMarginQ": 5,
+    "worstOutage": 5,
+    "qualified": true
+  },
+  {
+    "plan": [
+      7,
+      11
+    ],
+    "sends": 2,
+    "ports": "PQ",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 10
+    },
+    "outageMarginP": 5,
+    "outageMarginQ": 5,
+    "worstOutage": 5,
+    "qualified": true
+  },
+  {
+    "plan": [
+      8
+    ],
+    "sends": 1,
+    "ports": "P",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 5
+    },
+    "outageMarginP": 0,
+    "outageMarginQ": 5,
+    "worstOutage": 0,
+    "qualified": false
+  },
+  {
+    "plan": [
+      8,
+      10
+    ],
+    "sends": 2,
+    "ports": "PQ",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 10
+    },
+    "outageMarginP": 5,
+    "outageMarginQ": 5,
+    "worstOutage": 5,
+    "qualified": true
+  },
+  {
+    "plan": [
+      8,
+      11
+    ],
+    "sends": 2,
+    "ports": "PQ",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 10
+    },
+    "outageMarginP": 5,
+    "outageMarginQ": 5,
+    "worstOutage": 5,
+    "qualified": true
+  },
+  {
+    "plan": [
+      10
+    ],
+    "sends": 1,
+    "ports": "Q",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 5
+    },
+    "outageMarginP": 5,
+    "outageMarginQ": 0,
+    "worstOutage": 0,
+    "qualified": false
+  },
+  {
+    "plan": [
+      10,
+      11
+    ],
+    "sends": 2,
+    "ports": "QQ",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 10
+    },
+    "outageMarginP": 10,
+    "outageMarginQ": 0,
+    "worstOutage": 0,
+    "qualified": false
+  },
+  {
+    "plan": [
+      11
+    ],
+    "sends": 1,
+    "ports": "Q",
+    "noFault": {
+      "unique": true,
+      "winner": "01011011",
+      "cost": 0,
+      "margin": 5
+    },
+    "outageMarginP": 5,
+    "outageMarginQ": 0,
+    "worstOutage": 0,
+    "qualified": false
+  }
+]

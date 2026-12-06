@@ -1,0 +1,58 @@
+{
+  "schema": "trellis-supplement-package/1",
+  "config": {
+    "strip": "scout",
+    "wire": "direct",
+    "start": 6,
+    "length": 6
+  },
+  "senderWord": "01011011",
+  "plan": [
+    7,
+    10
+  ],
+  "fills": [
+    {
+      "slot": 7,
+      "port": "P",
+      "voltage": -5
+    },
+    {
+      "slot": 10,
+      "port": "Q",
+      "voltage": -5
+    }
+  ],
+  "mainStrip": [
+    -9,
+    9,
+    -9,
+    -9,
+    9,
+    -9,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    -9,
+    -9,
+    -9,
+    9
+  ],
+  "signOff": {
+    "word": "01011011",
+    "cost": 0,
+    "nextCost": 10,
+    "margin": 10,
+    "outageMargin": {
+      "P": 5,
+      "Q": 5
+    },
+    "worstOutageMargin": 5,
+    "totalSent": 2,
+    "totalAddedSoftCost": 0
+  },
+  "receiverGrouping": null
+}

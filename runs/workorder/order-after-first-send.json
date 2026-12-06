@@ -1,0 +1,18 @@
+{
+  "schema": "trellis-workorder/1",
+  "config": {
+    "strip": "scout",
+    "wire": "direct",
+    "start": 6,
+    "length": 6
+  },
+  "word": "01011011",
+  "plan": [
+    7,
+    10
+  ],
+  "sentSlots": [
+    7
+  ],
+  "state": "locked"
+}

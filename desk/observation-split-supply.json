@@ -1,0 +1,69 @@
+{
+  "schema": "trellis-desk-observation/1",
+  "packageFingerprint": "e0716570af36ffa048c33897fd32b5c2cb50dff812493d54bb55d6ddb37d4614",
+  "mode": "split-supply",
+  "measuredGrouping": {
+    "P": [
+      7
+    ],
+    "Q": [
+      10
+    ]
+  },
+  "fillsSeen": [
+    {
+      "slot": 7,
+      "portLabel": "P",
+      "realReading": -5
+    },
+    {
+      "slot": 10,
+      "portLabel": "Q",
+      "realReading": -5
+    }
+  ],
+  "independentReadback": {
+    "unique": true,
+    "winner": "01011011",
+    "tiedWords": [
+      "01011011"
+    ],
+    "cost": 0,
+    "nextCost": 10,
+    "margin": 10
+  },
+  "senderWord": "01011011",
+  "readbackMatchesSender": true,
+  "groupOutages": [
+    {
+      "group": "P",
+      "slotsDropped": [
+        7
+      ],
+      "unique": true,
+      "winner": "01011011",
+      "tiedWords": [
+        "01011011"
+      ],
+      "cost": 0,
+      "nextCost": 5,
+      "margin": 5
+    },
+    {
+      "group": "Q",
+      "slotsDropped": [
+        10
+      ],
+      "unique": true,
+      "winner": "01011011",
+      "tiedWords": [
+        "01011011"
+      ],
+      "cost": 0,
+      "nextCost": 5,
+      "margin": 5
+    }
+  ],
+  "worstMargin": 5,
+  "passesMarginSpec": true
+}
